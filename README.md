@@ -4,7 +4,7 @@
   <a href ="mailto:hatsuneko@tutamail.com">
     <img alt="Email" width =40px src="https://cdn-icons-png.flaticon.com/512/732/732200.png">
   </a>
-  <a href ="[https://www.linkedin.com/in/crystal-feng-23307219b](https://www.linkedin.com/in/sebastian-flores-leon-434ba51a2/)">
+  <a href ="https://www.linkedin.com/in/sebastian-flores-leon-434ba51a2/">
     <img alt="LinkedIn" width =40px src="https://cdn-icons-png.flaticon.com/512/2504/2504923.png">
   </a>
   
