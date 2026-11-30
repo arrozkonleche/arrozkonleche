@@ -20,7 +20,7 @@
 ### Languages and Technologies
 
 ![C++](https://img.shields.io/badge/C++-Solutions-blue.svg?style=flat&logo=c%2B%2B)
-![Python](https://img.shields.io/badge/python-%230000?style=for-the-badge&logo=python)
+![Python](https://img.shields.io/badge/python-darkgreen?logo=python)
 
 ![Git](https://img.shields.io/badge/-Git-%23F05032?style=flat&logo=git&logoColor=ffffff)
 ![GitHub](https://img.shields.io/badge/-GitHub-211F1F?style=flat&logo=github&logoColor=ffffff)
