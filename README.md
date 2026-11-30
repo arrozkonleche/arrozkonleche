@@ -1,4 +1,4 @@
 @arrozkonleche
-- UCR Student studying CS
-- Still trying to make experience
+- BS in CS @ UCR '22
+- Never worked in Software Development, need to rebuild experience
 
